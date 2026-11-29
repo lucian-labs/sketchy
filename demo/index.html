@@ -11,6 +11,52 @@
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="https://ds.lucianlabs.ca/waveloop.css" />
     <script type="module" src="https://ds.lucianlabs.ca/waveloop.js"></script>
+    <link rel="canonical" href="https://sketchy.lucianlabs.ca/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lucian Labs" />
+    <meta property="og:title" content="sketchy — @dank-inc/sketchy" />
+    <meta property="og:description" content="Interactive demo of @dank-inc/sketchy — a 2D canvas sketch framework where a sketch is a function that returns a frame function." />
+    <meta property="og:url" content="https://sketchy.lucianlabs.ca/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="sketchy — @dank-inc/sketchy" />
+    <meta name="twitter:description" content="Interactive demo of @dank-inc/sketchy — a 2D canvas sketch framework where a sketch is a function that returns a frame function." />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "@dank-inc/sketchy",
+  "description": "A 2D canvas sketch framework. A sketch is a function that receives its params and returns a frame function — the closure is where your state lives.",
+  "url": "https://sketchy.lucianlabs.ca/",
+  "codeRepository": "https://github.com/lucian-labs/sketchy",
+  "programmingLanguage": "TypeScript",
+  "keywords": [
+    "typescript",
+    "canvas",
+    "creative coding",
+    "creative",
+    "genart",
+    "generative",
+    "datavis",
+    "vis",
+    "sketch",
+    "2d",
+    "animation"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Elijah Lucian",
+    "url": "https://elijahlucian.ca"
+  },
+  "sameAs": [
+    "https://www.npmjs.com/package/@dank-inc/sketchy",
+    "https://github.com/lucian-labs/sketchy"
+  ],
+  "license": "https://spdx.org/licenses/MIT.html"
+}
+    </script>
+    <!-- The static block below is for readers without JavaScript; the wl-demo shell replaces it. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <style>.js .wl-static { display: none; }</style>
   </head>
   <body>
     <wl-demo
@@ -21,6 +67,25 @@
     >
       <div id="app"></div>
     </wl-demo>
+    <main class="wl-static">
+      <h1>sketchy</h1>
+      <p>A 2D canvas sketch framework. A sketch is a function that receives its params and returns a frame function — the closure is where your state lives.</p>
+      <pre><code>npm i @dank-inc/sketchy</code></pre>
+      <pre><code>const params = createParams({
+  containerId: 'root', // id of the container where you want a canvas
+  animate: true, // animated?
+  // dimensions: [1200, 1200], // size of canvas
+})
+
+import sketch from './sketches/sketch'
+
+loadSketch(sketch, params)</code></pre>
+      <p>
+        <a href="https://www.npmjs.com/package/@dank-inc/sketchy">@dank-inc/sketchy on npm</a> ·
+        <a href="https://github.com/lucian-labs/sketchy">source on GitHub</a> ·
+        <a href="https://lucianlabs.ca/packages/">all packages</a>
+      </p>
+    </main>
     <script type="module" src="./main.ts"></script>
   </body>
 </html>

@@ -1,0 +1,33 @@
+# @dank-inc/sketchy
+
+> A 2D canvas sketch framework. A sketch is a function that receives its params and returns a frame function — the closure is where your state lives.
+
+Interactive demo of @dank-inc/sketchy, by Elijah Lucian (Lucian Labs). Written in TypeScript, licence MIT.
+
+## Install
+
+```sh
+npm i @dank-inc/sketchy
+```
+
+## Example
+
+```ts
+const params = createParams({
+  containerId: 'root', // id of the container where you want a canvas
+  animate: true, // animated?
+  // dimensions: [1200, 1200], // size of canvas
+})
+
+import sketch from './sketches/sketch'
+
+loadSketch(sketch, params)
+```
+
+## Links
+
+- [Live demo](https://sketchy.lucianlabs.ca/): the interactive page this file sits beside
+- [README](https://github.com/lucian-labs/sketchy/blob/main/README.md): full usage and API notes
+- [Source on GitHub](https://github.com/lucian-labs/sketchy)
+- [@dank-inc/sketchy on npm](https://www.npmjs.com/package/@dank-inc/sketchy)
+- [All Lucian Labs packages](https://lucianlabs.ca/packages/)

@@ -2,15 +2,17 @@
   "name": "@dank-inc/sketchy",
   "version": "2.0.0",
   "author": "Elijah Lucian",
-  "description": "A Super-dank sketching library built with ♥ and typescript!",
+  "description": "A 2D canvas sketch framework. A sketch is a function that receives its params and returns a frame function — the closure is where your state lives.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dank-inc/sketchy"
+    "url": "git+https://github.com/lucian-labs/sketchy.git"
   },
+  "homepage": "https://sketchy.lucianlabs.ca",
   "files": [
     "lib"
   ],
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "license": "MIT",
   "keywords": [
     "typescript",
@@ -20,7 +22,10 @@
     "genart",
     "generative",
     "datavis",
-    "vis"
+    "vis",
+    "sketch",
+    "2d",
+    "animation"
   ],
   "scripts": {
     "lint": "tsc --noEmit",
